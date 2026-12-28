@@ -1,26 +1,26 @@
-# Choix de Conception - Page d'Accueil Responsive
+# Design Choices - Responsive Store Landing Page
 
-Ce document décrit les principaux choix de conception effectués lors du développement de la page d'accueil de la boutique.
+This document outlines the key design choices made during the development of the store's landing page.
 
-## 1. Structure HTML Sémantique
-- Utilisation de balises HTML5 sémantiques (`<header>`, `<nav>`, `<section>`, `<footer>`) pour améliorer l'accessibilité et le référencement (SEO).
-- Organisation claire en sections : Accueil (Hero), Produits, À propos (footer) et Contact.
+## 1. Semantic HTML Structure
+- Used semantic HTML5 tags (`<header>`, `<nav>`, `<section>`, `<footer>`) to improve accessibility and Search Engine Optimization (SEO).
+- Clear organization into sections: Home (Hero), Products, About (footer), and Contact.
 
-## 2. Mise en Page et Mise en Forme (CSS)
-- **Flexbox :** Utilisé pour la barre de navigation et le contenu du pied de page afin d'aligner facilement les éléments de manière flexible.
-- **CSS Grid :** La grille de produits utilise `display: grid` avec `repeat(auto-fit, minmax(250px, 1fr))`. Cela permet un alignement automatique des produits sans avoir besoin de définir manuellement le nombre de colonnes pour chaque taille d'écran.
-- **Typographie :** Choix d'une police sans-serif moderne ('Segoe UI') pour une lisibilité optimale sur les interfaces numériques.
+## 2. Layout and Styling (CSS)
+- **Flexbox:** Used for the navigation bar and footer content to easily align elements in a flexible manner.
+- **CSS Grid:** The product grid utilizes `display: grid` with `repeat(auto-fit, minmax(250px, 1fr))`. This allows for automatic product alignment without needing to manually define the number of columns for each screen size.
+- **Typography:** Chose a modern sans-serif font ('Segoe UI') for optimal readability on digital interfaces.
 
-## 3. Design Responsif
-- Approche axée sur la flexibilité : utilisation de pourcentages et d'unités relatives (`rem`, `vh`) pour les espacements et les tailles.
-- **Media Queries :** Implémentation de points de rupture (ex: 768px) pour transformer le menu de navigation horizontal en un menu mobile vertical "burger" activable via JavaScript.
+## 3. Responsive Design
+- Flexibility-driven approach: use of percentages and relative units (`rem`, `vh`) for spacing and sizing.
+- **Media Queries:** Implementation of breakpoints (e.g., 768px) to transform the horizontal navigation menu into a vertical "burger" mobile menu toggleable via JavaScript.
 
-## 4. Expérience Utilisateur et Interactivité
-- **Effets au Survol (Hover) :**
-    - Zoom sur les produits (`translateY`) et sur les logos (`scale(1.1)`) pour donner une sensation de profondeur et d'interactivité.
-    - Transitions fluides (`0.3s ease`) pour une navigation agréable.
-- **Navigation Collante (Sticky Header) :** L'en-tête reste visible en haut de la page lors du défilement pour un accès rapide au menu.
+## 4. User Experience and Interactivity
+- **Hover Effects:**
+    - Zoom on products (`translateY`) and logos (`scale(1.1)`) to provide a sense of depth and interactivity.
+    - Smooth transitions (`0.3s ease`) for a pleasant browsing experience.
+- **Sticky Header:** The header remains visible at the top of the page while scrolling for quick menu access.
 
-## 5. Palette de Couleurs
-- Base neutre (#f4f4f4 et #fff) pour mettre en valeur les images des produits.
-- Couleur d'accentuation vive (#ff4757 - corail/rouge) utilisée pour les boutons d'appel à l'action (CTA) et les liens actifs, attirant l'attention de l'utilisateur.
+## 5. Color Palette
+- Neutral base (#f4f4f4 and #fff) to highlight product images.
+- Vibrant accent color (#ff4757 - coral/red) used for Call to Action (CTA) buttons and active links, drawing the user's attention.
