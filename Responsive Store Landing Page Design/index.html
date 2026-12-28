@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Store Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home"><img src="images/logo.png" alt="Store Logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Modern Collection 2024</h2>
+            <p>Discover our new arrivals and find your perfect style.</p>
+            <a href="#products" class="btn">Shop New Arrivals</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2 class="section-title">Our Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product1.jpg" alt="Product 1">
+                </div>
+                <div class="product-info">
+                    <h3>Classic Watch</h3>
+                    <p>A timeless timepiece for every occasion. Elegant and durable.</p>
+                    <div class="price">$129.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product2.jpg" alt="Product 2">
+                </div>
+                <div class="product-info">
+                    <h3>Wireless Headphones</h3>
+                    <p>Experience high-quality sound with noise-canceling technology.</p>
+                    <div class="price">$199.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product3.jpg" alt="Product 3">
+                </div>
+                <div class="product-info">
+                    <h3>Running Shoes</h3>
+                    <p>Lightweight and comfortable shoes designed for maximum performance.</p>
+                    <div class="price">$89.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product4.png" alt="Product 4">
+                </div>
+                <div class="product-info">
+                    <h3>Retro Camera</h3>
+                    <p>Capture your favorite moments with this vintage-inspired camera.</p>
+                    <div class="price">$249.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product5.jpg" alt="Product 5">
+                </div>
+                <div class="product-info">
+                    <h3>Leather Bag</h3>
+                    <p>Handcrafted premium leather bag for style and durability.</p>
+                    <div class="price">$159.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/product6.jpg" alt="Product 6">
+                </div>
+                <div class="product-info">
+                    <h3>Smart Speaker</h3>
+                    <p>Voice-controlled smart speaker with rich sound and smart features.</p>
+                    <div class="price">$129.99</div>
+                    <button class="shop-now">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="images/logo-footer.png" alt="Store Logo" class="footer-logo">
+                <p>Providing high-quality products for our customers since 2020.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-envelope"></i> info@patjeanshop.com</p>
+                <p><i class="fas fa-phone"></i> +225 01 02 03 04</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Store St, Abidjan, Côte d'Ivoire</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Patjean Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
