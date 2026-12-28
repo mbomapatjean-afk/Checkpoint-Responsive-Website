@@ -1,0 +1,230 @@
+:root {
+  --color-primary: #5C3216;
+  --color-secondary: #A67538;
+  --color-accent-yellow: #F2A922;
+  --color-accent-blue: #1A365D;
+  --color-accent-teal: #2C7DA0;
+  --color-bg-main: #f8f8f8;
+  --color-bg-card: #f8f8f8;
+  --color-text-main: #3B2618;
+  --color-border-light: #E8DFD5;
+
+  --font-script: 'Alex Brush', cursive;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.brand-script {
+  font-family: var(--font-script);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--color-bg-card);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand img {
+  height: 75px;
+  width: auto;
+}
+.nav-link {
+  font-weight: 500;
+  color: var(--color-text-main);
+  transition: color 0.3s;
+}
+.nav-link:hover {
+  color: var(--color-secondary);
+}
+
+/*  Navbar Toggle */
+#nav-toggle {
+  display: none;
+}
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    display: none;
+  }
+  #nav-toggle:checked ~ .navbar-collapse {
+    display: block;
+  }
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/PASTEL.jpeg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero h1 {
+  color: white;
+  font-size: 3.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero .brand-script {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: -1rem;
+}
+
+/* Buttons */
+.btn-primary-delicieuse {
+  background-color: var(--color-primary);
+  color: var(--color-bg-main);
+  border-radius: 8px;
+  padding: 12px 30px;
+  border: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary-delicieuse:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-bg-main);
+}
+
+/* Cards */
+.card-menu {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(92, 50, 22, 0.08);
+  height: 100%;
+  transition: transform 0.3s;
+  margin-bottom: 20px;
+}
+.card-menu:hover {
+  transform: translateY(-5px);
+}
+.card-menu img {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+}
+.card-body {
+  padding: 2rem;
+}
+.card-title {
+  margin-bottom: 1.25rem;
+  font-size: 1.25rem;
+}
+.card-text {
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+
+.price-tag {
+  color: var(--color-secondary);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* "Voir Plus" logic without JS */
+#menu-toggle {
+  display: none;
+}
+.more-menu-items {
+  display: none;
+}
+#menu-toggle:checked ~ .row .more-menu-items {
+  display: flex;
+}
+#menu-toggle:checked ~ .text-center .btn-voir-plus {
+  display: none;
+}
+
+/* About Us */
+.about-img {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+.form-control {
+  border-color: var(--color-border-light);
+  border-radius: 8px;
+  padding: 12px;
+}
+.form-control:focus {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 0.25rem rgba(166, 117, 56, 0.25);
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-accent-blue);
+  color: white;
+  padding: 60px 0 30px;
+  border-top: 5px solid var(--color-secondary);
+}
+.footer-logo {
+  max-width: 150px;
+  margin-bottom: 20px;
+  background: white;
+  padding: 10px;
+  border-radius: 50%;
+}
+footer h4 {
+  color: var(--color-secondary);
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+footer p, footer ul {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+footer a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color: var(--color-secondary);
+}
+.social-icons a {
+  font-size: 1.5rem;
+  margin-right: 15px;
+  color: white;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+section {
+  padding: 80px 0;
+}
+
+hr.separator {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(166, 117, 56, 0.75), rgba(0, 0, 0, 0));
+  margin: 40px 0;
+}

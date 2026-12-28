@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Délicieuse — Savory bites, main courses, party platters, sweet treats, cakes, crepes, and homemade drinks delivered to Abidjan and Grand-Bassam.">
+  <title>La Délicieuse — Sweetness on your taste buds!</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@600;700&family=Poppins:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="images/logo.jpeg" alt="La Délicieuse">
+      </a>
+      
+      <input type="checkbox" id="nav-toggle">
+      <label for="nav-toggle" class="navbar-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </label>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="container">
+      <span class="brand-script h2">Sweetness on your taste buds</span>
+      <h1>La Délicieuse</h1>
+      <p class="lead mb-4">Homemade savory bites, main courses, and sweet treats, delivered anywhere in Abidjan.</p>
+      <a href="#menu" class="btn btn-primary-delicieuse btn-lg">Explore the Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Menu Section -->
+    <section id="menu">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2>Our Gourmet Menu</h2>
+          <p class="text-muted">Homemade delights for all your occasions.</p>
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <div class="row g-4">
+          <!-- Item 1 -->
+          <div class="col-md-4">
+            <div class="card-menu">
+              <img src="images/PASTEL.jpeg" class="card-img-top" alt="Pastels">
+              <div class="card-body">
+                <h3 class="h5 card-title">Mini Pastels (Chicken/Meat)</h3>
+                <p class="card-text small text-muted">Golden and crispy turnovers stuffed with chicken and cheese or minced meat.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">5,000 FCFA</span>
+                  <span class="small text-muted">20 pcs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="col-md-4">
+            <div class="card-menu">
+              <img src="images/QUICHE.jpeg" class="card-img-top" alt="Quiches">
+              <div class="card-body">
+                <h3 class="h5 card-title">Mini Quiches (Ham/Chicken)</h3>
+                <p class="card-text small text-muted">Savory little tarts topped with ham or chicken in a creamy filling.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">7,000 FCFA</span>
+                  <span class="small text-muted">10 pcs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="col-md-4">
+            <div class="card-menu">
+              <img src="images/MINI PIZZA.jpeg" class="card-img-top" alt="Mini Pizzas">
+              <div class="card-body">
+                <h3 class="h5 card-title">Mini Pizzas</h3>
+                <p class="card-text small text-muted">Soft pizzas topped with tomato sauce, melting cheese, and black olives.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">5,000 FCFA</span>
+                  <span class="small text-muted">10 pcs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hidden Items (Visible on Checkbox toggle) -->
+          <div class="col-md-4 more-menu-items">
+            <div class="card-menu">
+              <img src="images/BARRE DE CAKE.jpeg" class="card-img-top" alt="Cakes">
+              <div class="card-body">
+                <h3 class="h5 card-title">Homemade Cakes</h3>
+                <p class="card-text small text-muted">Fluffy yogurt, chocolate, or milk cakes. A treat for snack time.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">3,000 FCFA</span>
+                  <span class="small text-muted">Per unit</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 more-menu-items">
+            <div class="card-menu">
+              <img src="images/DEGUÊ.jpeg" class="card-img-top" alt="Dêguê">
+              <div class="card-body">
+                <h3 class="h5 card-title">Dêguê & Curd Milk</h3>
+                <p class="card-text small text-muted">Traditional blend of millet pearls and creamy curd milk.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">3,000 FCFA</span>
+                  <span class="small text-muted">1 Liter</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 more-menu-items">
+            <div class="card-menu">
+              <img src="images/NEM.jpeg" class="card-img-top" alt="Nems">
+              <div class="card-body">
+                <h3 class="h5 card-title">Nems (Spring Rolls)</h3>
+                <p class="card-text small text-muted">Crispy spring rolls served hot.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price-tag">5,000 FCFA</span>
+                  <span class="small text-muted">20 pcs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <label for="menu-toggle" class="btn btn-primary-delicieuse btn-voir-plus">See More</label>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separator">
+
+    <!-- About Us Section -->
+    <section id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 mb-4 mb-md-0">
+            <img src="images/patissiere.png" class="img-fluid about-img" alt="La Pâtissière">
+          </div>
+          <div class="col-md-6">
+            <h2 class="mb-4">About La Délicieuse</h2>
+            <p>Under the direction of <strong>Joselyne Konan</strong>, La Délicieuse is much more than a restaurant. It's a universe of artisanal flavors where every bite is prepared with passion and refinement.</p>
+            <p>We specialize in catering services, fine pastry, and events in Abidjan and Grand-Bassam. Our slogan, <em>"Sweetness on your taste buds"</em>, guides each of our culinary choices to offer you an unforgettable gourmet experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separator">
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light shadow-sm">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="text-center mb-5">
+              <h2>Contact Us</h2>
+              <p>A special order or a question? Write to us!</p>
+            </div>
+            <form action="#">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn btn-primary-delicieuse btn-lg mt-3">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 text-center text-lg-start">
+          <img src="images/logo.jpeg" alt="La Délicieuse Logo" class="footer-logo">
+          <p class="mt-2">The secret of your delights. A unique culinary experience in Abidjan.</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=61570051735793"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <h4>Quick Links</h4>
+          <ul class="list-unstyled">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 text-center text-lg-start">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt me-2"></i> 10 BP 2454 Abidjan 10 - Port-Bouët, Route de Bassam, Ivory Coast</p>
+          <p><i class="fas fa-phone me-2"></i> +225 07 49 50 03 71 / 05 66 79 52 15</p>
+          <p><i class="fas fa-envelope me-2"></i> akrejoselyne@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 La Délicieuse. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
